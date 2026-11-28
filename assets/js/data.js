@@ -55,7 +55,7 @@ window.PUBS = [
     authors: ["Ufaq Khan", "Umair Nawaz", "Sathira Silva", "Numan Saeed", "Muhammad Umer Sheikh", "Muhammad Bilal", "Junaid Qadir", "Lena Maier-Hein", "Yutong Xie", "Muhammad Haris Khan"],
     venue: "NeurIPS 2026", venueFull: "Conference on Neural Information Processing Systems",
     thumb: "medcache.jpg",
-    tldr: "Surgical video generators waste most of their compute re-deriving content that has not changed. MedCache decides, region by region, where cached features are safe to reuse, reaching up to 3.8× faster generation with no retraining.",
+    tldr: "Video generators waste most of their compute re-deriving content that has not changed. MedCache decides, region by region, where cached features are safe to reuse, reaching up to 3.8× faster generation with no retraining.",
     links: { paper: "https://openreview.net/pdf?id=nJdSfl9uaK", project: "https://ufaqkhan.github.io/MedCache-Website/", page: "https://neurips.cc/virtual/2026/loc/sydney/poster/149788" }
   },
   {
