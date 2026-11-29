@@ -24,7 +24,7 @@ The existing project pages (`/MedCache-Website/`, `/DCRM-Website/`, `/MedObvious
 |---|---|
 | News items | `assets/js/data.js` → `NEWS` (newest first) |
 | Papers, links, `featured` flag (large card vs. one line), summaries | `assets/js/data.js` → `PUBS` |
-| Citation count / h-index, "last updated" | `assets/js/data.js` → `SITE` |
+| "Last updated" date | `assets/js/data.js` → `SITE` |
 | Bio, research themes, experience, service, honors | `index.html` |
 | CV PDF | replace `assets/docs/Ufaq_Khan_CV.pdf` |
 | Paper thumbnails | add a 16:10 image to `assets/thumbs/` and set `thumb: "file.jpg"` |

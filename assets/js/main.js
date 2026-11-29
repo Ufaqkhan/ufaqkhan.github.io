@@ -15,12 +15,6 @@
     });
   }
 
-  /* ---------------------------------------------------------- site facts */
-  if (SITE.scholar) {
-    $("#factCites").textContent = SITE.scholar.citations;
-    $("#factH").textContent = SITE.scholar.hindex;
-    $("#factAsOf").textContent = "(Scholar, " + SITE.scholar.asOf + ")";
-  }
   if (SITE.updated) $("#updated").textContent = SITE.updated;
 
   /* ---------------------------------------------------------------- news */

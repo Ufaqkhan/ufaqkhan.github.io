@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ufaq Khan — World Models &amp; Medical AI, MBZUAI</title>
-  <meta name="description" content="Ufaq Khan is a PhD student in Computer Vision at MBZUAI working on video world models and trustworthy foundation models for medical and general computer vision.">
+  <title>Ufaq Khan — Video World Models, MBZUAI</title>
+  <meta name="description" content="Ufaq Khan is a PhD student in Computer Vision at MBZUAI working on video world models, fast and faithful simulators for surgery and the physical world.">
   <meta name="author" content="Ufaq Khan">
   <meta name="keywords" content="Ufaq Khan, MBZUAI, computer vision, medical imaging, vision-language models, world models, surgical AI, NeurIPS, CVPR, MICCAI">
   <link rel="canonical" href="https://ufaqkhan.github.io/">
 
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Ufaq Khan — World Models & Medical AI">
-  <meta property="og:description" content="PhD student at MBZUAI working on world models and foundation models for medical and general computer vision.">
+  <meta property="og:title" content="Ufaq Khan — Video World Models">
+  <meta property="og:description" content="PhD student at MBZUAI working on video world models for surgery and the physical world.">
   <meta property="og:url" content="https://ufaqkhan.github.io/">
   <meta property="og:image" content="https://ufaqkhan.github.io/assets/img/og-card.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +23,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 
   <script>
@@ -109,14 +109,6 @@
       <div class="hero__text">
         <p class="eyebrow">PhD Student · Computer Vision · MBZUAI</p>
         <h1 class="hero__name">Ufaq Khan</h1>
-        <p class="hero__lede">I work on world models and foundation models for medical and general computer vision, so that machines can anticipate how a scene will unfold, quickly enough to be useful and reliably enough to be trusted.</p>
-
-        <div class="hero__bio">
-          <p>I am a PhD student in Computer Vision at the <a href="https://mbzuai.ac.ae/">Mohamed bin Zayed University of Artificial Intelligence</a> (MBZUAI), advised by Prof.&nbsp;Muhammad Haris Khan. My current focus is <b>video world models</b>: models that learn how a scene changes over time and generate what may come next. They could let a surgical team preview a step before taking it, or let a robot weigh an action before acting, but today they are slow and costly to run. I work on removing that barrier in both surgical and general-purpose video.</p>
-          <p>I also study what makes foundation models dependable in medicine: whether vision-language models notice invalid inputs, and how one vision model can serve many imaging domains. My recent work appears at NeurIPS, CVPR (Highlight), ECCV, ICML and MICCAI.</p>
-          <p>Before the PhD, I completed an MSc in Computer Vision at MBZUAI with Prof.&nbsp;Abdulmotaleb El Saddik and Prof.&nbsp;Muhammad Haris Khan. I have also adapted SAM2 to surgical video at Qatar University, worked as a data scientist at AIQ, and been an R&amp;D engineer at MBZUAI on retinal and fetal ultrasound imaging.</p>
-        </div>
-
         <ul class="links" aria-label="Contact and profiles">
           <li><a class="chip" href="mailto:ufaq.khan@mbzuai.ac.ae"><svg class="i"><use href="#i-mail"/></svg>Email</a></li>
           <li><a class="chip chip--accent" href="assets/docs/Ufaq_Khan_CV.pdf"><svg class="i"><use href="#i-cv"/></svg>CV</a></li>
@@ -124,18 +116,21 @@
           <li><a class="chip" href="https://github.com/Ufaqkhan"><svg class="i"><use href="#i-github"/></svg>GitHub</a></li>
           <li><a class="chip" href="https://www.linkedin.com/in/ufaq-khan-7118a21a7/"><svg class="i"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
         </ul>
+        <div class="hero__lede">
+          <p class="hero__label">Research focus</p>
+          <p>I work on <strong>video world models</strong>, generative models that learn how a scene evolves and <strong>predict what happens next</strong>. My goal is to make them <strong>fast and faithful</strong> enough to serve as simulators, for surgery and for the physical world.</p>
+        </div>
+
+        <div class="hero__bio">
+          <p>I am a PhD student in Computer Vision at the <a href="https://mbzuai.ac.ae/">Mohamed bin Zayed University of Artificial Intelligence</a> (MBZUAI), advised by Prof.&nbsp;Muhammad Haris Khan. A reliable world model would let a surgical team rehearse a step, or a robot test an action, before anything is done for real. Today, generating even a few seconds of video takes many passes through a very large model, and speeding this up can easily damage the details that matter most, such as an instrument tip or a moving pedestrian. In MedCache and WorldCache, computation is reused only where the scene allows it, which makes generation considerably faster without retraining.</p>
+          <p>I also study when medical foundation models can be relied upon, for example whether vision-language models notice invalid inputs and how one vision model can serve many imaging domains. My recent work appears at NeurIPS, CVPR (Highlight), ECCV, ICML and MICCAI.</p>
+        </div>
 
         <!-- Optional call-out. Uncomment and edit when relevant.
         <p class="callout"><b>Open to research internships</b> for summer 2027 on medical foundation models and world models. Feel free to reach out.</p>
         -->
       </div>
 
-      <dl class="facts" aria-label="At a glance">
-        <div class="fact"><dt>Focus</dt><dd>World models &amp; trustworthy foundation models</dd></div>
-        <div class="fact"><dt>Venues</dt><dd>NeurIPS · CVPR · ECCV · ICML · MICCAI · MIDL</dd></div>
-        <div class="fact"><dt>Citations</dt><dd><span id="factCites">313</span> · h-index <span id="factH">11</span> <small id="factAsOf">(Scholar, Nov 2026)</small></dd></div>
-        <div class="fact"><dt>Based in</dt><dd><svg class="i i-inline"><use href="#i-pin"/></svg>Abu Dhabi, UAE</dd></div>
-      </dl>
     </section>
 
     <!-- ============================ NEWS ============================ -->
@@ -153,13 +148,13 @@
     <section class="section wrap" id="research" aria-labelledby="research-h">
       <div class="section__head">
         <h2 id="research-h">Research</h2>
-        <p class="section__sub">One question runs through my work: what must a model get right before people can rely on it? I study it in world models, my current focus, and in the medical foundation models around them.</p>
+        <p class="section__sub">World models are my main research direction. Around them, I study what makes medical foundation models dependable.</p>
       </div>
 
       <article class="focus">
         <p class="focus__tag">Current focus</p>
         <h3>World models for medical and general vision</h3>
-        <p class="focus__why">Recognizing what is in a frame is only part of intelligence; acting well also requires anticipating what happens next. Video world models offer this, and are candidate simulators for surgery, robotics and driving. The obstacle is cost: each video passes through a large diffusion model many times, far too slowly for interactive use. I study where that computation is redundant and how to remove it without retraining, while keeping the motion and fine detail that carry meaning.</p>
+        <p class="focus__why">Recognizing what is in a frame is only part of intelligence. Acting well also requires anticipating what happens next. Video world models offer this, and are candidate simulators for surgery, robotics and driving. The obstacle is cost. Each video passes through a large diffusion model many times, far too slowly for interactive use. I study where that computation is redundant and how to remove it without retraining, while keeping the motion and fine detail that carry meaning.</p>
         <div class="tracks">
           <div class="track">
             <h4>Medical world models</h4>
@@ -197,7 +192,7 @@
     <section class="section wrap" id="publications" aria-labelledby="pubs-h">
       <div class="section__head">
         <h2 id="pubs-h">Selected Publications</h2>
-        <p class="section__sub">Main papers. <span class="me-key">Ufaq Khan</span> is highlighted. The full list is in the <a href="assets/docs/Ufaq_Khan_CV.pdf">CV</a> and on <a href="https://scholar.google.com/citations?user=7gHFVw4AAAAJ&amp;hl=en">Google Scholar</a>.</p>
+        <p class="section__sub">The full list is in the <a href="assets/docs/Ufaq_Khan_CV.pdf">CV</a> and on <a href="https://scholar.google.com/citations?user=7gHFVw4AAAAJ&amp;hl=en">Google Scholar</a>.</p>
       </div>
       <div class="selected" id="selectedList">
         <noscript><p>The publication list requires JavaScript. Please see <a href="https://scholar.google.com/citations?user=7gHFVw4AAAAJ&amp;hl=en">Google Scholar</a> or the <a href="assets/docs/Ufaq_Khan_CV.pdf">CV</a>.</p></noscript>
@@ -231,7 +226,7 @@
             <li>
               <div class="tl__when">Jun – Aug 2024</div>
               <div class="tl__what"><b>Data Scientist</b>, AIQ <span class="muted">· Abu Dhabi</span>
-                <p>Time-series segmentation of oil-drilling operations with Mamba, attention and HourglassNet1D models; +14% accuracy, deployed in production.</p></div>
+                <p>Time-series segmentation of oil-drilling operations with Mamba, attention and HourglassNet1D models. Accuracy improved by 14% and the system was deployed in production.</p></div>
             </li>
             <li>
               <div class="tl__when">Mar 2022 – Aug 2023</div>
@@ -241,7 +236,7 @@
             <li>
               <div class="tl__when">2021 – 2023</div>
               <div class="tl__what"><b>Earlier roles</b>
-                <p>Data Analyst at TELUS International; drone-imagery intern at Exponent Technology Services, Dubai; coding instructor at Purple Tutor and BrightChamps.</p></div>
+                <p>Data Analyst at TELUS International, drone-imagery intern at Exponent Technology Services in Dubai, and coding instructor at Purple Tutor and BrightChamps.</p></div>
             </li>
           </ol>
         </div>
@@ -252,12 +247,12 @@
             <li>
               <div class="tl__when">2025 – present</div>
               <div class="tl__what"><b>PhD, Computer Vision</b>, MBZUAI
-                <p>Advisor: Prof. Muhammad Haris Khan. Fully funded scholarship.</p></div>
+                <p>Advised by Prof. Muhammad Haris Khan. Fully funded scholarship.</p></div>
             </li>
             <li>
               <div class="tl__when">2023 – 2025</div>
               <div class="tl__what"><b>MSc, Computer Vision</b>, MBZUAI
-                <p>Advisors: Prof. Abdulmotaleb El Saddik, Prof. Muhammad Haris Khan. Fully funded scholarship.</p></div>
+                <p>Advised by Prof. Abdulmotaleb El Saddik. Fully funded scholarship.</p></div>
             </li>
             <li>
               <div class="tl__when">2019 – 2021</div>
@@ -311,7 +306,7 @@
             <li><b>Teaching Assistant</b>, MBZUAI
               <span class="muted">Deep Learning for Visual Computing (Dec 2025 – May 2026)</span></li>
             <li><b>Teaching Assistant</b>, MBZUAI
-              <span class="muted">Deep Learning; Human and Computer Vision (Fall 2025)</span></li>
+              <span class="muted">Deep Learning, and Human and Computer Vision (Fall 2025)</span></li>
             <li><b>Coding Instructor</b>, Purple Tutor &amp; BrightChamps
               <span class="muted">Python and data science for 60+ international students (2021 – 2023)</span></li>
           </ul>
@@ -320,14 +315,14 @@
         <div class="card">
           <h3 class="h3">Service &amp; leadership</h3>
           <ul class="plain">
-            <li><b>Organizer</b>, <a href="https://mi4medfm.github.io/2026/">MI4MedFM workshop</a>
+            <li><b>Lead Organizer</b>, <a href="https://mi4medfm.github.io/2026/">MI4MedFM workshop</a>
               <span class="muted">Mechanistic Interpretability for Medical Foundation Models, MICCAI 2026</span></li>
             <li><b>General Secretary</b>, Graduate Student Council
               <span class="muted">MBZUAI, 2024 – 2025</span></li>
             <li><b>Career Ambassador</b>, Career Services
-              <span class="muted">MBZUAI, 2023 – present; CV coaching, event MC</span></li>
+              <span class="muted">MBZUAI, 2023 – present. CV coaching and event MC</span></li>
             <li><b>Vice President</b>, Alumni Association
-              <span class="muted">IUST, 2022 – present; webinars on AI in healthcare</span></li>
+              <span class="muted">IUST, 2022 – present. Webinars on AI in healthcare</span></li>
           </ul>
         </div>
 
@@ -337,6 +332,7 @@
             <li><svg class="i i-inline"><use href="#i-award"/></svg><b>CVPR 2026 Highlight</b>, Keep It Frozen</li>
             <li><svg class="i i-inline"><use href="#i-award"/></svg><b>Best Presentation Award</b>, FMC-UIA Challenge @ ISBI 2026</li>
             <li><svg class="i i-inline"><use href="#i-award"/></svg><b>Best Paper Award</b>, CaPTion @ MICCAI 2024</li>
+            <li><svg class="i i-inline"><use href="#i-award"/></svg><b>Most Inspirational Leader Award</b>, MBZUAI 2025</li>
             <li><svg class="i i-inline"><use href="#i-award"/></svg><b>Best Ambassador</b>, MBZUAI 2024</li>
             <li><svg class="i i-inline"><use href="#i-award"/></svg>Fully funded PhD and MSc scholarships, MBZUAI</li>
             <li><svg class="i i-inline"><use href="#i-award"/></svg>University Gold Medal, M.Tech 2021</li>
