@@ -105,7 +105,7 @@ window.PUBS = [
   {
     id: "khan2026surgicalreview", year: 2026, type: "journal", featured: true,
     title: "Surgical Scene Understanding in the Era of Foundation AI Models: A Comprehensive Review",
-    authors: ["Ufaq Khan", "Umair Nawaz", "Adnan Qayyum", "Shazad Ashraf", "Yutong Xie", "Muhammad Haris Khan", "Muhammad Bilal", "Junaid Qadir"],
+    authors: ["Ufaq Khan", "Umair Nawaz", "Adnan Qayyum", "Insha Baig", "Mahmood Alam", "Shazad Q. Ashraf", "Yutong Xie", "Muhammad Haris Khan", "Muhammad Bilal", "Junaid Qadir"],
     venue: "IEEE Access", venueFull: "IEEE Access",
     thumb: "surgical-review.jpg",
     tldr: "A map of how foundation models are changing surgical scene understanding, from tool and phase recognition to vision-language reasoning, and of what still blocks their use in the operating room.",
