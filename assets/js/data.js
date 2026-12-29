@@ -109,7 +109,7 @@ window.PUBS = [
     venue: "IEEE Access", venueFull: "IEEE Access",
     thumb: "surgical-review.jpg",
     tldr: "A map of how foundation models are changing surgical scene understanding, from tool and phase recognition to vision-language reasoning, and of what still blocks their use in the operating room.",
-    links: { arxiv: "https://arxiv.org/abs/2502.14886" }
+    links: { arxiv: "https://arxiv.org/abs/2502.14886", project: "https://ufaqkhan.github.io/Awesome-Surgical-Scene-Understanding/" }
   },
 
   /* ------------------------ more recent papers ----------------------- */
