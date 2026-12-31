@@ -91,7 +91,7 @@ window.PUBS = [
     venue: "MIDL 2026", venueFull: "Medical Imaging with Deep Learning (PMLR 315)",
     thumb: "fetalhead.jpg",
     tldr: "Most fetal-ultrasound segmentation errors sit on a 2-pixel boundary band where speckle hides the edge. Boundary-positive contrast and a calibrated pseudo-label gate learn through it from few labels.",
-    links: { paper: "https://proceedings.mlr.press/v315/khan26a.html" }
+    links: { paper: "https://proceedings.mlr.press/v315/khan26a.html", project: "https://ufaqkhan.github.io/UltraSemiNet-page/" }
   },
   {
     id: "khan2026aurora", year: 2026, type: "workshop", featured: true,
